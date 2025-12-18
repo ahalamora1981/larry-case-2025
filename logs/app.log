@@ -1,0 +1,38 @@
+2025-08-03 15:50:00 | INFO | 用户: jtao 尝试登录
+2025-08-03 15:51:28 | INFO | 用户: jtao 尝试登录
+2025-08-03 15:52:54 | INFO | 用户: jtao 尝试登录
+2025-08-03 15:52:54 | ERROR | 用户: jtao 的角色不正确
+2025-08-03 16:34:19 | INFO | 用户: admin 尝试登录
+2025-08-03 16:35:59 | INFO | 用户: admin 尝试登录
+2025-08-03 16:36:08 | INFO | 用户: admin 尝试登录
+2025-08-03 16:41:58 | INFO | 用户: jtao 尝试登录
+2025-08-03 16:42:10 | INFO | 用户: admin 尝试登录
+2025-08-03 17:09:25 | INFO | 用户: admin 尝试登录
+2025-08-03 17:10:05 | INFO | 用户: admin 尝试登录
+2025-08-03 17:25:43 | INFO | 用户: admin 尝试登录
+2025-08-03 17:25:50 | ERROR | 导入失败: schema lengths differ
+2025-08-03 17:27:37 | ERROR | 导入失败: unable to find column "立案时间"; valid columns: ["首次导入时间", "公司名称", "手别", "案件id", "用户ID", "用户名", "用户姓名", "身份证号码", "性别", "民族", "身份证地址", "注册手机号", "列表ID", "融担模式", "合同号", "资方机构", "融担公司", "合同金额", "放款日期", "最后一期应还款日", "借款期数", "利率", "逾期开始日期", "上一个还款日期", "列表逾期天数", "待还本金", "待还费用", "待还金额", "数据提取日", "代偿回购本金", "代偿回购利息", "代偿回购罚息", "代偿回购总额", "最晚代偿时间", "是否可诉", "承办律所", "承办律师", "所属省/市", "法院全称"]
+2025-08-03 17:32:06 | ERROR | 导入失败: type Int64 is incompatible with expected type String
+2025-08-03 17:35:07 | ERROR | 导入失败: Excel export requires 'xlsxwriter' not found.
+Please install using the command `pip install xlsxwriter`.
+2025-08-03 17:35:37 | INFO | 用户: admin 尝试登录
+2025-08-03 18:34:31 | INFO | 用户: admin 尝试登录
+2025-08-03 18:41:21 | INFO | 用户: admin 尝试登录
+2025-08-03 20:57:42 | INFO | 用户: admin 尝试登录
+2025-08-04 06:56:03 | INFO | 用户: admin 尝试登录
+2025-08-04 08:46:40 | INFO | 用户: admin 尝试登录
+2025-08-04 09:29:01 | ERROR | 更新失败: unable to append to a DataFrame of width 46 with a DataFrame of width 45
+2025-08-04 09:38:29 | ERROR | 更新失败: unable to vstack, column names don't match: "立案时间" and "首次导入时间"
+2025-08-04 09:46:45 | ERROR | 更新失败: unable to vstack, column names don't match: "立案时间" and "首次导入时间"
+2025-08-04 21:56:01 | INFO | 用户: admin 尝试登录
+2025-08-04 22:00:02 | INFO | 用户: admin 尝试登录
+2025-08-04 22:09:34 | ERROR | 更新失败: unable to append to a DataFrame of width 46 with a DataFrame of width 48
+2025-08-07 14:57:51 | INFO | 用户: admin 尝试登录
+2025-08-07 16:04:28 | ERROR | 更新失败: unable to vstack, column names don't match: "立案成功时间" and "导入时间"
+2025-08-07 16:07:47 | INFO | 用户: admin 尝试登录
+2025-08-07 16:08:31 | ERROR | 更新失败: unable to vstack, column names don't match: "立案成功时间" and "导入时间"
+2025-08-07 16:30:48 | INFO | 用户: chenhao 尝试登录
+2025-08-07 16:32:07 | INFO | 用户: jtao 尝试登录
+2025-09-12 15:44:03 | INFO | 用户: jtao 尝试登录
+2025-09-12 15:46:30 | INFO | 用户: jtao 尝试登录
+2025-09-12 15:49:25 | INFO | 用户: jtao 尝试登录
